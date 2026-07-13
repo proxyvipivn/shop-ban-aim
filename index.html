@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP ALL FREE FIRE - TRUNGSANG X SHOP</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Thư viện 3D & Hiệu ứng -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Nhạc nền tự động phát -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        Trình duyệt không hỗ trợ phát nhạc
+    
+
+    <!-- Màn hình chào mừng -->
+    <div id="welcomeScreen" class="welcome-screen">
+        <h1 class="welcome-text">CHÀO MỪNG ĐẾN VỚI SHOP ALL FREE FIRE<br>TRUNGSANG X SHOP👾</h1>
+    </div>
+
+    <!-- Thanh tải -->
+    <div id="loadingScreen" class="loading-screen hidden">
+        <div class="loading-text">ĐANG TẢI SHOP... <span id="loadPercent">0%</span></div>
+        <div class="load-bar">
+            <div id="loadProgress" class="load-progress"></div>
+        </div>
+    </div>
+
+    <!-- Trang Shop chính -->
+    <div id="mainShop" class="main-shop hidden">
+        <div class="container">
+            <h2 class="main-title">SHOP ALL</h2>
+
+            <!-- Nút menu -->
+            <div class="menu-buttons">
+                <button class="menu-btn" onclick="showMenu('sanpham')">📦 SẢN PHẨM</button>
+                <button class="menu-btn" onclick="showMenu('gia')">💸 GIÁ/ALL SP</button>
+                <button class="menu-btn" onclick="showMenu('lienhe')">📞 THÔNG TIN ADMIN</button>
+            </div>
+
+            <!-- Nội dung Sản phẩm -->
+            <div id="sanpham" class="content-section hidden">
+                <h3 class="section-title">DANH SÁCH SẢN PHẨM 🚀</h3>
+                <div class="product-item">DRIP MENU, PROXY ADR 🚀</div>
+                <div class="product-item">FLUORITE 🚀</div>
+                <div class="product-item">MIGUL LITE 🚀</div>
+                <div class="product-item">MIGUL PRO 🚀</div>
+                <div class="product-item">PROXY VIP V2 🚀(All AIM)</div>
+                <div class="product-item">CHỨNG CHỈ 👑ESGIN💎</div>
+            </div>
+
+            <!-- Nội dung Giá -->
+            <div id="gia" class="content-section hidden">
+                <h3 class="section-title">BẢNG GIÁ SẢN PHẨM 💸</h3>
+
+                <div class="price-card">
+                    <h4>DRIP MENU ADR 🚀</h4>
+                    <p>180.000 VNĐ - 7 NGÀY 🛍️</p>
+                    <p>350.000 VNĐ - 30 NGÀY 🛍️</p>
+                    <h4>PROXY ADR 🚀</h4>
+                    <p>80.000 VNĐ - 1 NGÀY 🛍️</p>
+                    <p>160.000 VNĐ - 7 NGÀY 🛍️</p>
+                    <p>320.000 VNĐ - 30 NGÀY 🛍️</p>
+                    <p class="check">ANTIBAN ✅ | ALL ADR ✅</p>
+                </div>
+
+                <div class="price-card">
+                    <h4>FLUORITE 🚀</h4>
+                    <p>120.000 VNĐ - 1 NGÀY 🛍️</p>
+                    <p>280.000 VNĐ - 7 NGÀY 🛍️</p>
+                    <p>520.000 VNĐ - 30 NGÀY 🛍️</p>
+                    <p class="check">ANTIBAN ✅ | TIPA ALL IOS ✅</p>
+                </div>
+
+                <div class="price-card">
+                    <h4>MIGUL LITE 🚀</h4>
+                    <p>100.000 VNĐ - 1 NGÀY 🛍️</p>
+                    <p>300.000 VNĐ - 7 NGÀY 🛍️</p>
+                    <p>700.000 VNĐ - 30 NGÀY 🛍️</p>
+                    <h4>MIGUL PRO 🚀</h4>
+                    <p>25.000 VNĐ - 1 GIỜ 🛍️</p>
+                    <p>170.000 VNĐ - 1 NGÀY 🛍️</p>
+                    <p>310.000 VNĐ - 7 NGÀY 🛍️</p>
+                    <p>715.000 VNĐ - 30 NGÀY 🛍️</p>
+                    <p class="check">ANTIBAN ✅ | ALL IOS ✅</p>
+                </div>
+
+                <div class="price-card">
+                    <h4>PROXY VIP V2 🚀 (ALL AIM)</h4>
+                    <p>30.000 VNĐ - 1 NGÀY 🛍️</p>
+                    <p>110.000 VNĐ - 7 NGÀY 🛍️</p>
+                    <p>220.000 VNĐ - 30 NGÀY 🛍️</p>
+                </div>
+
+                <div class="price-card">
+                    <h4>CHỨNG CHỈ 👑ESGIN💎</h4>
+                    <p>160.000 VNĐ 🛍️ - Gói Lấy Ngay (Không bảo hành)</p>
+                    <p>280.000 VNĐ 🛍️ - Gói Lấy Ngay (Bảo hành 40 ngày)</p>
+                    <p>320.000 VNĐ 🛍️ - Gói Lấy Ngay (Bảo hành 300 ngày)</p>
+                    <p class="check">Toàn bộ chứng chỉ sử dụng 1 năm ✅</p>
+                    <p class="note">⚙️ Chức năng chi tiết vui lòng liên hệ Admin</p>
+                </div>
+            </div>
+
+            <!-- Nội dung Liên hệ -->
+            <div id="lienhe" class="content-section hidden">
+                <h3 class="section-title">THÔNG TIN ADMIN 👾</h3>
+                <div class="contact-card">
+                    <a href="tel:0372822927" class="contact-link">
+                        <i class="fa fa-phone-square"></i> ZALO ADMIN: 0372822927
+                    </a>
+                    <a href="https://zalo.me/g/myvfgfidweld9ovmd7t4" target="_blank" class="contact-link">
+                        <i class="fa fa-users"></i> GIA NHẬP BOX ZALO
+                    </a>
+                    <p class="note">🛍️ Vui lòng liên hệ Admin để được hỗ trợ mua hàng nhanh nhất!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
