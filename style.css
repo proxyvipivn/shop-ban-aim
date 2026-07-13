@@ -1,0 +1,253 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f0f23, #1a1a3d);
+    min-height: 100vh;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Màn hình chào mừng */
+.welcome-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    background: linear-gradient(135deg, #0f0f23, #1a1a3d);
+    animation: fadeOut 5s forwards;
+}
+
+.welcome-text {
+    font-size: 28px;
+    font-weight: 900;
+    text-align: center;
+    color: #ffffff;
+    text-shadow: 0 0 8px #fff, 0 0 15px #00ffff, 0 0 25px #ff00ff;
+    -webkit-text-stroke: 2px #000;
+    animation: glowText 1.5s infinite alternate, text3d 3s infinite;
+    line-height: 1.5;
+    padding: 0 15px;
+}
+
+/* Thanh tải */
+.loading-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 9998;
+    background: linear-gradient(135deg, #0f0f23, #1a1a3d);
+}
+
+.loading-text {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px #00ffff;
+}
+
+.load-bar {
+    width: 80%;
+    max-width: 400px;
+    height: 20px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    border: 2px solid #fff;
+    box-shadow: 0 0 15px #00ffff;
+}
+
+.load-progress {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #00ffff, #ff00ff);
+    transition: width 0.3s;
+    box-shadow: 0 0 20px #00ffff;
+}
+
+/* Trang Shop chính */
+.main-shop {
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.main-title {
+    font-size: 40px;
+    font-weight: 900;
+    text-align: center;
+    margin-bottom: 40px;
+    text-shadow: 0 0 10px #fff, 0 0 20px #ff00ff;
+    -webkit-text-stroke: 1px #000;
+    animation: glowText 2s infinite alternate;
+    transform: perspective(500px) rotateX(5deg);
+}
+
+.menu-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.menu-btn {
+    padding: 15px 25px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #2d2d7a, #5a2d8a);
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 5px 15px rgba(0,255,255,0.3);
+    transform: perspective(400px) translateZ(0);
+}
+
+.menu-btn:hover {
+    transform: perspective(400px) translateZ(10px) scale(1.05);
+    box-shadow: 0 8px 25px rgba(255,0,255,0.5);
+    text-shadow: 0 0 8px #fff;
+}
+
+.content-section {
+    animation: fadeIn 0.5s;
+}
+
+.section-title {
+    font-size: 26px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 25px;
+    color: #00ffff;
+    text-shadow: 0 0 10px #00ffff;
+    transform: perspective(300px) rotateY(-5deg);
+}
+
+.product-item {
+    padding: 15px;
+    margin: 10px 0;
+    background: rgba(255,255,255,0.08);
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 0 0 8px #fff;
+    border: 1px solid rgba(255,255,255,0.2);
+    transform: perspective(300px) translateZ(2px);
+    transition: all 0.3s;
+}
+
+.product-item:hover {
+    transform: perspective(300px) translateZ(8px) scale(1.02);
+    box-shadow: 0 0 15px #ff00ff;
+}
+
+.price-card, .contact-card {
+    background: rgba(255,255,255,0.08);
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 5px 20px rgba(0,255,255,0.2);
+    transform: perspective(400px) rotateX(2deg);
+}
+
+.price-card h4 {
+    font-size: 22px;
+    margin: 10px 0;
+    color: #ff00ff;
+    text-shadow: 0 0 8px #ff00ff;
+}
+
+.price-card p {
+    font-size: 17px;
+    margin: 8px 0;
+    padding-left: 10px;
+}
+
+.check {
+    color: #00ff4c;
+    font-weight: bold;
+    text-shadow: 0 0 5px #00ff4c;
+}
+
+.note {
+    margin-top: 15px;
+    font-style: italic;
+    color: #ffcc00;
+}
+
+.contact-link {
+    display: block;
+    padding: 15px;
+    margin: 12px 0;
+    background: rgba(0,255,255,0.1);
+    border-radius: 10px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: bold;
+    text-align: center;
+    transition: all 0.3s;
+    text-shadow: 0 0 5px #fff;
+}
+
+.contact-link:hover {
+    background: rgba(255,0,255,0.2);
+    transform: scale(1.03);
+    box-shadow: 0 0 15px #ff00ff;
+}
+
+/* Hiệu ứng chính */
+@keyframes fadeOut {
+    0% {opacity: 1;}
+    90% {opacity: 1;}
+    100% {opacity: 0; visibility: hidden;}
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes glowText {
+    from {text-shadow: 0 0 8px #fff, 0 0 15px #00ffff, 0 0 25px #ff00ff;}
+    to {text-shadow: 0 0 12px #fff, 0 0 25px #00ffff, 0 0 40px #ff00ff;}
+}
+
+@keyframes text3d {
+    0% {transform: perspective(500px) rotateX(-3deg) rotateY(2deg);}
+    50% {transform: perspective(500px) rotateX(3deg) rotateY(-2deg);}
+    100% {transform: perspective(500px) rotateX(-3deg) rotateY(2deg);}
+}
+
+/* Tối ưu cho iPhone/iPad */
+@media (max-width: 480px) {
+    .welcome-text {font-size: 22px;}
+    .main-title {font-size: 32px;}
+    .menu-btn {font-size: 16px; padding: 12px 20px;}
+}
